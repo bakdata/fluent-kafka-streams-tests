@@ -12,7 +12,7 @@ kafka-streams-avro-serde = { group = "io.confluent", name = "kafka-streams-avro-
 kafka-streams-protobuf-serde = { group = "io.confluent", name = "kafka-streams-protobuf-serde" }
 avro = { group = "org.apache.avro", name = "avro", version = "1.12.1" }
 protobuf = { group = "com.google.protobuf", name = "protobuf-java", version = "4.36.2" }
-jool = { group = "org.jooq", name = "jool", version = "0.9.15" }
+jool = { group = "org.jooq", name = "jool", version = "0.9.16" }
 
 junit-platform-launcher = { group = "org.junit.platform", name = "junit-platform-launcher" }
 junit-jupiter = { group = "org.junit.jupiter", name = "junit-jupiter", version.ref = "junitJupiter" }
